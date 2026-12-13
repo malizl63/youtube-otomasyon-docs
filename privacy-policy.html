@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Personal YouTube Shorts Scheduler</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; line-height: 1.65; color: #1f2937; }
+    h1, h2 { color: #111827; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p><strong>Last Updated:</strong> December 2026</p>
+
+  <h2>1. Overview</h2>
+  <p>
+    Personal YouTube Shorts Scheduler is a private automation script operated exclusively by the
+    channel owner to upload and schedule their own original videos from Google Drive to their own
+    YouTube channel using a schedule defined in Google Sheets.
+  </p>
+
+  <h2>2. Google API Services &amp; Data Accessed</h2>
+  <p>The application accesses only the channel owner's own Google account via OAuth 2.0 with the following scopes:</p>
+  <ul>
+    <li><strong>YouTube Data API (youtube.upload, youtube.readonly):</strong> Upload and schedule videos and verify channel ownership.</li>
+    <li><strong>Google Drive API (drive.readonly):</strong> Download the video file specified by the owner's Google Sheets queue temporarily during upload.</li>
+    <li><strong>Google Sheets API (spreadsheets):</strong> Read scheduled video metadata (title, description, tags, date) and record the published YouTube link.</li>
+  </ul>
+
+  <h2>3. Data Storage &amp; Sharing</h2>
+  <p>
+    No user data, video files, or metadata are shared with third parties, sold, or permanently stored
+    on external servers. Video files are downloaded to an ephemeral runner directory solely for the
+    duration of the YouTube upload and deleted immediately upon completion.
+  </p>
+
+  <h2>4. Compliance</h2>
+  <p>
+    This tool's use of information received from Google APIs adheres to the
+    <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">
+      Google API Services User Data Policy
+    </a>, including the Limited Use requirements, and complies with the
+    <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a>
+    and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.
+  </p>
+
+  <h2>5. Revoking Access</h2>
+  <p>
+    The owner may revoke API access at any time via
+    <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Security Settings</a>.
+  </p>
+</body>
+</html>
